@@ -1,0 +1,32 @@
+{
+  "name": "sample-todo-repo",
+  "version": "1.0.0",
+  "description": "A small Express + Prisma backend implementing a Todo CRUD API. Used as a control repository for multi-repo RAG retrieval testing.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "keywords": [
+    "express",
+    "prisma",
+    "todo",
+    "crud",
+    "zod"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^5.16.1",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.4",
+    "prisma": "^5.16.1",
+    "supertest": "^7.0.0"
+  }
+}
